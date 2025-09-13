@@ -1,0 +1,388 @@
+
+.main-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to right, #b5f9f4, #a6f7fd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.entry-options {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 28px; 
+  font-weight: 600;
+  color: #1212f8;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.entry-options h1 {
+  margin: 0;
+}
+
+.entry-options h1:hover {
+  transform: scale(1.05);
+  color: #0167d3;
+}
+
+.entry-options span {
+  font-size: 28px;
+  color: #292929;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0a0b0b, #131414);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #b5f9f4, #a6f7fd);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: scale(1.02);
+}
+
+.login-card h2 {
+  color: #121212;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.input-field,
+.role-dropdown {
+  width: 95%;
+  padding: 12px 16px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  color: #333;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus,
+.role-dropdown:focus {
+  border-color: #00bcd4;
+  outline: none;
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-button:hover {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+  transform: scale(1.03);
+}
+
+.login-card p {
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(to right, #007bff, #0056b3);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-toggle {
+  position: absolute;
+  left: 20px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.menu-toggle:hover {
+  transform: scale(1.1);
+}
+
+.admin-body {
+  display: flex;
+  margin-top: 60px;
+  height: calc(100vh - 60px);
+}
+
+.admin-sidebar {
+  width: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.admin-sidebar.open {
+  width: 220px;
+  padding: 20px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-sidebar li {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.admin-sidebar li:hover {
+  background-color: #e2e6ea;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f1f1f1;
+  overflow-y: auto;
+  transition: padding 0.3s ease;
+}
+
+.logout-button {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+}
+
+
+.patient-list {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+  background: linear-gradient(to right, #f9f9f9, #e3f2fd);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color:#1d1b1b
+}
+
+.patient-list h3 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.patient-table th,
+.patient-table td {
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.patient-table th {
+  background-color: #bbdefb;
+  color: #010306;
+  font-weight: 600;
+}
+
+.patient-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.patient-table tr:hover {
+  background-color: #e3f2fd;
+  transition: background-color 0.3s ease;
+}
+
+.error-message {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.appointment-list {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  background: linear-gradient(to right, #fdfdfd, #e3f2fd);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: black; /* Ensures all text is black */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.appointment-list h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: black;
+}
+
+.appointment-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.appointment-table th,
+.appointment-table td {
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  text-align: left;
+  color: black;
+}
+
+.appointment-table th {
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+}
+
+.appointment-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.appointment-table tr:hover {
+  background-color: #d6eaff;
+  transition: background-color 0.3s ease;
+}
+
+.appointment-table td {
+  vertical-align: middle;
+}
+
+.prescription-list {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  background: linear-gradient(to right, #fdfdfd, #e8f5e9);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.prescription-list h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: black;
+}
+
+.prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.prescription-table th,
+.prescription-table td {
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  text-align: left;
+  color: black;
+}
+
+.prescription-table th {
+  background-color: #28a745;
+  color: white;
+  font-weight: 600;
+}
+
+.prescription-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.prescription-table tr:hover {
+  background-color: #d4edda;
+  transition: background-color 0.3s ease;
+}
+
+.prescription-table td {
+  vertical-align: middle;
+}

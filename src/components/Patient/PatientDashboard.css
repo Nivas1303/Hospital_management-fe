@@ -1,0 +1,114 @@
+.patient-dashboard-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.patient-dashboard-header {
+  display: flex;
+  align-items: center;
+  background-color: #3498db;
+  color: white;
+  padding: 15px 25px;
+  font-size: 1.8rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.patient-hamburger {
+  font-size: 2rem;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.patient-dashboard-body {
+  display: flex;
+  height: 100%;
+}
+
+.patient-sidebar {
+  width: 220px;
+  background-color: #ecf0f1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.patient-sidebar button {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.patient-sidebar button:hover {
+  background-color: #2980b9;
+}
+
+.patient-content-area {
+  flex: 1;
+  padding: 30px;
+  background-color: #f9f9f9;
+}
+
+.patient-placeholder {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.patient-placeholder h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+}
+
+.patient-placeholder p {
+  font-size: 1rem;
+  color: #7f8c8d;
+}
+.patient-logout-btn {
+  margin-left: auto;
+  padding: 8px 16px;
+  background-color: white;
+  color: #3498db;
+  border: 2px solid #3498db;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.patient-logout-btn:hover {
+  background-color: #ecf0f1;
+}
+.patient-prescription-list {
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.patient-prescription-card {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.patient-prescription-card:hover {
+  transform: translateY(-5px);
+  background-color: #34495e;
+}

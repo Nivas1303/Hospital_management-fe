@@ -1,0 +1,39 @@
+.appointment-booking-container {
+  text-align: center;
+  padding: 20px;
+}
+.appointment-booking-container h3 {
+  color: #000; 
+}
+
+.doctor-dropdown {
+  padding: 10px;
+  font-size: 1rem;
+  margin-top: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 80%;
+  max-width: 400px;
+}
+
+.book-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #2980b9;
+}
+
+.booking-status {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #2c3e50;
+}
